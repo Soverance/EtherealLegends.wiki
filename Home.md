@@ -1,7 +1,9 @@
 Welcome to the **_Ethereal Legends C++ Module_** wiki!
 
 [Official Website](http://www.ethereallegends.com)
+
 [Gameplay Guide](http://soverance.com/ethereal/guide/)
+
 [Steam Store](http://store.steampowered.com/app/428980)
 
 This wiki is designed to function as technical documentation of the _Ethereal Legends C++ Module_, an Unreal Engine 4 project by Scott McCutchen of Soverance Studios.
